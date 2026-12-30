@@ -1,4 +1,4 @@
-"""Reconstruye la sesion de respaldo_ableton_indie_dance.json en un set NUEVO de Ableton Live 12 (via AbletonMCP, puerto 9877).
+"""Reconstruye la sesion de respaldo_ableton_v2.json (o del archivo indicado con --archivo NOMBRE.json) en un set NUEVO de Ableton Live 12 (via AbletonMCP, puerto 9877).
 
   python restaurar_sesion.py --simular     prueba completa sin conectarse a Ableton
   python restaurar_sesion.py --ejecutar    crea pistas, dispositivos, notas y arreglo en el set abierto
@@ -16,9 +16,10 @@ EFECTOS = {'Eq8': 'EQ Eight', 'Saturator': 'Saturator', 'AutoFilter2': 'Auto Fil
 INSTRUMENTOS = {'Kick 909 1': 'query:Samples#FileId_1705', 'Clap 909 Reviv': 'query:Samples#FileId_2689',
                 'Clap Machine 1': 'query:Samples#FileId_2740', 'Vocal Choir Pure C4': 'query:Samples#FileId_43086',
                 'Vocal Robot': 'query:Samples#FileId_348', '909 Core Kit': 'query:Drums#FileId_5620',
-                'Percussion Core Kit': 'query:Drums#FileId_5633', 'Operator': 'query:Synths#Operator',
+                'Percussion Core Kit': 'query:Drums#FileId_5633', 'Analog': 'query:Synths#Analog', 'Operator': 'query:Synths#Operator',
                 'Brunello Bass Rolling': USUARIO + 'Operator:Brunello%20Bass%20Rolling.adv',
                 'Brunello Bass Mid': USUARIO + 'Drift:Brunello%20Bass%20Mid.adv',
+                'Brunello Lead Circo': USUARIO + 'Drift:Brunello%20Lead%20Circo.adv',
                 'Brunello Arp v2': USUARIO + 'Wavetable:Brunello%20Arp%20v2.adv'}
 CAMPOS = ('pitch', 'start_time', 'duration', 'velocity', 'mute', 'probability', 'velocity_deviation', 'release_velocity')
 
@@ -55,7 +56,7 @@ class Simulado:
             for d in t['devices']:
                 self.modelo.setdefault(d['name'], d)
                 self.modelo.setdefault(EFECTOS.get(d['class_name'], ''), d)
-        self.cues, self.escrituras = [], 0
+        self.cues, self.escrituras, self.slots = [], 0, 8
 
     def __call__(self, tipo, **p):
         t = self.t[p['track_index']] if isinstance(p.get('track_index'), int) and p['track_index'] < len(self.t) else None
@@ -74,7 +75,7 @@ class Simulado:
             assert q['min'] - 1e-6 <= p['value'] <= q['max'] + 1e-6
             q['value'] = p['value']; self.escrituras += 1
         elif tipo == 'create_clip':
-            assert t['midi'] and p['clip_index'] < 8 and p['clip_index'] not in t['ses']
+            assert t['midi'] and p['clip_index'] < self.slots and p['clip_index'] not in t['ses']
             t['ses'][p['clip_index']] = dict(name='', length=p['length'], notes=[])
         elif tipo == 'create_audio_clip':
             assert not t['midi'] and p['clip_index'] not in t['ses']
@@ -83,11 +84,12 @@ class Simulado:
         elif tipo == 'set_clip_name': t['ses'][p['clip_index']]['name'] = p['name']
         elif tipo == 'duplicate_session_clip_to_arrangement':
             t['arr'].append(dict(t['ses'][p['clip_index']], start_time=p['destination_time']))
+        elif tipo == 'edit_structure': self.slots += 1
         elif tipo == 'create_locator': self.cues.append(p['name'])
         elif tipo == 'get_mixer_state': return dict(target_id='x', sends=[{}] * 4)
         elif tipo == 'get_session_snapshot':
             return dict(tracks=[dict(index=i, name=x['name'], devices=x['dev'], arrangement_clips=x['arr'],
-                        clip_slots=[dict(has_clip=j in x['ses'], clip=x['ses'].get(j)) for j in range(8)])
+                        clip_slots=[dict(has_clip=j in x['ses'], clip=x['ses'].get(j)) for j in range(self.slots)])
                         for i, x in enumerate(self.t)], return_tracks=[{}] * 4, cue_points=self.cues)
         return {}
 
@@ -154,10 +156,17 @@ def restaurar(L, O):
                             lambda: L('set_device_parameter', track_index=t['index'], device_index=pos, parameter_index=p['index'], value=p['value']))
 
     print('4/6 clips, notas y arreglo')
+    def unicos(t):
+        return len({clave(s['clip']) for s in t['clip_slots'] if s['has_clip']} | {clave(c) for c in t['arrangement_clips']})
+    hay = len(ahora['tracks'][0]['clip_slots'])
+    faltan = max(0, max(sum(s['has_clip'] for s in t['clip_slots']) + unicos(t) - len({clave(s['clip']) for s in t['clip_slots'] if s['has_clip']}) for t in S['tracks']) - hay)
+    for _ in range(faltan):
+        L('edit_structure', action='create_scene')
+    slots = hay + faltan
     for t in S['tracks']:
         i, hueco = t['index'], {}
         sesion = [(s['index'], s['clip']) for s in t['clip_slots'] if s['has_clip']]
-        libres = [s['index'] for s in t['clip_slots'] if not s['has_clip']]
+        libres = [j for j in range(slots) if j not in {k for k, _ in sesion}]
         todos = list(sesion)
         vistos = {clave(c) for _, c in sesion}
         for c in t['arrangement_clips']:
@@ -205,7 +214,9 @@ def restaurar(L, O):
 
 
 if __name__ == '__main__':
-    with open(os.path.join(AQUI, 'respaldo_ableton_indie_dance.json'), encoding='utf8') as f:
+    archivo = sys.argv[sys.argv.index('--archivo') + 1] if '--archivo' in sys.argv else 'respaldo_ableton_v2.json'
+    print('Respaldo:', archivo)
+    with open(os.path.join(AQUI, archivo), encoding='utf8') as f:
         O = json.load(f)
     if '--simular' in sys.argv:
         L = Simulado(O['snapshot'])

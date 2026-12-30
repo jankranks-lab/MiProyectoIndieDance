@@ -2,6 +2,10 @@
 
 **Si Ableton sigue abierto cuando actives la licencia, no uses esto: guarda directamente con Ctrl+S.** Así lo conservas todo, incluido Serum. Esta restauración es el plan B.
 
+## Versiones
+- `respaldo_ableton_v2.json` (por defecto): 124 BPM, version Indie Dance con 21 pistas.
+- `respaldo_ableton_indie_dance.json`: sesion anterior, 127 BPM. Anade `--archivo respaldo_ableton_indie_dance.json`.
+
 ## Pasos
 1. Abre Ableton con un set **nuevo** (Ctrl+N) y comprueba que AbletonMCP está activo.
 2. Prueba sin tocar nada: `python restaurar_sesion.py --simular`
@@ -15,7 +19,7 @@ En este PC, Python está en
 También puedes pedirle a Claude: *"restaura la sesión desde MiProyectoIndieDance"*.
 
 ## Qué reconstruye
-Tempo, 18 pistas, dispositivos nativos con sus valores, clips de Session, notas MIDI, arreglo, volúmenes, paneos, envíos y locators.
+Tempo, todas las pistas, dispositivos nativos con sus valores, clips de Session, notas MIDI, arreglo, volúmenes, paneos, envíos y locators.
 
 ## Qué NO puede reconstruir
 AbletonMCP no da acceso a estos datos:
