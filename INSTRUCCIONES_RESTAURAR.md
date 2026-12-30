@@ -3,7 +3,8 @@
 **Si Ableton sigue abierto cuando actives la licencia, no uses esto: guarda directamente con Ctrl+S.** Así lo conservas todo, incluido Serum. Esta restauración es el plan B.
 
 ## Versiones
-- `respaldo_ableton_v2.json` (por defecto): 124 BPM, version Indie Dance con 21 pistas.
+- `respaldo_ableton_v3_original.json` (por defecto): 127 BPM, 18 pistas originales con ajustes de mezcla.
+- `respaldo_ableton_v2.json`: 124 BPM, version Indie Dance con 21 pistas (descartada). Usa `--archivo`.
 - `respaldo_ableton_indie_dance.json`: sesion anterior, 127 BPM. Anade `--archivo respaldo_ableton_indie_dance.json`.
 
 ## Pasos

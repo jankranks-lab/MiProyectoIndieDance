@@ -1,4 +1,4 @@
-"""Reconstruye la sesion de respaldo_ableton_v2.json (o del archivo indicado con --archivo NOMBRE.json) en un set NUEVO de Ableton Live 12 (via AbletonMCP, puerto 9877).
+"""Reconstruye la sesion de respaldo_ableton_v3_original.json (o del archivo indicado con --archivo NOMBRE.json) en un set NUEVO de Ableton Live 12 (via AbletonMCP, puerto 9877).
 
   python restaurar_sesion.py --simular     prueba completa sin conectarse a Ableton
   python restaurar_sesion.py --ejecutar    crea pistas, dispositivos, notas y arreglo en el set abierto
@@ -11,7 +11,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 FX = 'query:AudioFx#'
 USUARIO = 'query:UserLibrary#Presets:Instruments:'
 EFECTOS = {'Eq8': 'EQ Eight', 'Saturator': 'Saturator', 'AutoFilter2': 'Auto Filter', 'StereoGain': 'Utility',
-           'Compressor2': 'Compressor', 'Erosion2': 'Erosion', 'Chorus2': 'Chorus-Ensemble', 'Delay': 'Delay'}
+           'Compressor2': 'Compressor', 'Erosion2': 'Erosion', 'Chorus2': 'Chorus-Ensemble', 'Delay': 'Delay', 'DrumBuss': 'Drum Buss'}
 # FileId depende de la base de datos de ESTE PC: si uno falla, el script lo avisa y sigue.
 INSTRUMENTOS = {'Kick 909 1': 'query:Samples#FileId_1705', 'Clap 909 Reviv': 'query:Samples#FileId_2689',
                 'Clap Machine 1': 'query:Samples#FileId_2740', 'Vocal Choir Pure C4': 'query:Samples#FileId_43086',
@@ -214,7 +214,7 @@ def restaurar(L, O):
 
 
 if __name__ == '__main__':
-    archivo = sys.argv[sys.argv.index('--archivo') + 1] if '--archivo' in sys.argv else 'respaldo_ableton_v2.json'
+    archivo = sys.argv[sys.argv.index('--archivo') + 1] if '--archivo' in sys.argv else 'respaldo_ableton_v3_original.json'
     print('Respaldo:', archivo)
     with open(os.path.join(AQUI, archivo), encoding='utf8') as f:
         O = json.load(f)
