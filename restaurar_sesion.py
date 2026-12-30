@@ -20,7 +20,8 @@ INSTRUMENTOS = {'Kick 909 1': 'query:Samples#FileId_1705', 'Clap 909 Reviv': 'qu
                 'Brunello Bass Rolling': USUARIO + 'Operator:Brunello%20Bass%20Rolling.adv',
                 'Brunello Bass Mid': USUARIO + 'Drift:Brunello%20Bass%20Mid.adv',
                 'Brunello Lead Circo': USUARIO + 'Drift:Brunello%20Lead%20Circo.adv',
-                'Brunello Arp v2': USUARIO + 'Wavetable:Brunello%20Arp%20v2.adv'}
+                'Brunello Arp v2': USUARIO + 'Wavetable:Brunello%20Arp%20v2.adv',
+                'Brunello Pad Oscuro v2': USUARIO + 'Wavetable:Brunello%20Pad%20Oscuro%20v2.adv'}
 CAMPOS = ('pitch', 'start_time', 'duration', 'velocity', 'mute', 'probability', 'velocity_deviation', 'release_velocity')
 
 
