@@ -1,0 +1,1122 @@
+[
+ {
+  "pista": "B-DARK VERB (retorno)",
+  "dispositivo": "Mixer",
+  "parametro": "Volumen",
+  "unidad": "dB",
+  "base": 0,
+  "puntos": [
+   [
+    49,
+    0
+   ],
+   [
+    49,
+    "-inf"
+   ],
+   [
+    50,
+    "-inf"
+   ],
+   [
+    51,
+    0
+   ],
+   [
+    113,
+    0
+   ],
+   [
+    113,
+    "-inf"
+   ],
+   [
+    114,
+    "-inf"
+   ],
+   [
+    115,
+    0
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "ARP",
+  "dispositivo": "Auto Filter",
+  "parametro": "Frequency",
+  "unidad": "Hz",
+  "base": 625,
+  "puntos": [
+   [
+    33,
+    625
+   ],
+   [
+    47,
+    4000
+   ],
+   [
+    49,
+    4000
+   ],
+   [
+    49,
+    625
+   ],
+   [
+    65,
+    625
+   ],
+   [
+    81,
+    1200
+   ],
+   [
+    89,
+    625
+   ],
+   [
+    97,
+    625
+   ],
+   [
+    111,
+    5000
+   ],
+   [
+    113,
+    5000
+   ],
+   [
+    113,
+    800
+   ],
+   [
+    145,
+    2200
+   ],
+   [
+    153,
+    500
+   ]
+  ],
+  "linea_del_usuario": true
+ },
+ {
+  "pista": "ARP",
+  "dispositivo": "Mixer",
+  "parametro": "Send B",
+  "unidad": "dB",
+  "base": -22,
+  "puntos": [
+   [
+    41,
+    -22
+   ],
+   [
+    47,
+    -10
+   ],
+   [
+    49,
+    -22
+   ],
+   [
+    105,
+    -22
+   ],
+   [
+    111,
+    -10
+   ],
+   [
+    113,
+    -22
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "ARP",
+  "dispositivo": "Delay",
+  "parametro": "Dry/Wet",
+  "unidad": "%",
+  "base": 22,
+  "puntos": [
+   [
+    80,
+    22
+   ],
+   [
+    81,
+    40
+   ],
+   [
+    81,
+    22
+   ],
+   [
+    128,
+    22
+   ],
+   [
+    129,
+    40
+   ],
+   [
+    129,
+    22
+   ],
+   [
+    144,
+    22
+   ],
+   [
+    145,
+    40
+   ],
+   [
+    145,
+    22
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "SNARE ROLL",
+  "dispositivo": "Auto Filter",
+  "parametro": "Frequency",
+  "unidad": "Hz",
+  "base": 10000,
+  "puntos": [
+   [
+    41,
+    1500
+   ],
+   [
+    49,
+    10000
+   ],
+   [
+    105,
+    1500
+   ],
+   [
+    113,
+    10000
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "SNARE ROLL",
+  "dispositivo": "Mixer",
+  "parametro": "Send B",
+  "unidad": "dB",
+  "base": -20,
+  "puntos": [
+   [
+    41,
+    -20
+   ],
+   [
+    49,
+    -6
+   ],
+   [
+    49,
+    -20
+   ],
+   [
+    105,
+    -20
+   ],
+   [
+    113,
+    -6
+   ],
+   [
+    113,
+    -20
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "KICK 909",
+  "dispositivo": "EQ Eight",
+  "parametro": "1 Frequency",
+  "unidad": "Hz",
+  "base": 28,
+  "puntos": [
+   [
+    41,
+    28
+   ],
+   [
+    47,
+    110
+   ],
+   [
+    49,
+    110
+   ],
+   [
+    49,
+    28
+   ],
+   [
+    105,
+    28
+   ],
+   [
+    111,
+    110
+   ],
+   [
+    113,
+    110
+   ],
+   [
+    113,
+    28
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "BASS ROLLING NATIVO",
+  "dispositivo": "EQ Eight (el primero)",
+  "parametro": "1 Frequency",
+  "unidad": "Hz",
+  "base": 30,
+  "puntos": [
+   [
+    41,
+    30
+   ],
+   [
+    47,
+    200
+   ],
+   [
+    49,
+    200
+   ],
+   [
+    49,
+    30
+   ],
+   [
+    105,
+    30
+   ],
+   [
+    111,
+    200
+   ],
+   [
+    113,
+    200
+   ],
+   [
+    113,
+    30
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "BASS ROLLING NATIVO",
+  "dispositivo": "Operator",
+  "parametro": "Filter Freq",
+  "unidad": "Hz",
+  "base": 85,
+  "puntos": [
+   [
+    49,
+    85
+   ],
+   [
+    65,
+    85
+   ],
+   [
+    81,
+    110
+   ],
+   [
+    81,
+    85
+   ],
+   [
+    113,
+    85
+   ],
+   [
+    145,
+    125
+   ],
+   [
+    145,
+    85
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "BASS MID NATIVO",
+  "dispositivo": "Drift",
+  "parametro": "LP Freq",
+  "unidad": "Hz",
+  "base": 320,
+  "puntos": [
+   [
+    65,
+    320
+   ],
+   [
+    81,
+    450
+   ],
+   [
+    113,
+    320
+   ],
+   [
+    129,
+    500
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "LEAD CIRCO",
+  "dispositivo": "Auto Filter",
+  "parametro": "Frequency",
+  "unidad": "Hz",
+  "base": 10000,
+  "puntos": [
+   [
+    57,
+    10000
+   ],
+   [
+    81,
+    10000
+   ],
+   [
+    81,
+    1200
+   ],
+   [
+    105,
+    10000
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "LEAD CIRCO",
+  "dispositivo": "Mixer",
+  "parametro": "Send A",
+  "unidad": "dB",
+  "base": -18,
+  "puntos": [
+   [
+    64,
+    -18
+   ],
+   [
+    65,
+    -8
+   ],
+   [
+    65,
+    -18
+   ],
+   [
+    80,
+    -18
+   ],
+   [
+    81,
+    -8
+   ],
+   [
+    81,
+    -18
+   ],
+   [
+    120,
+    -18
+   ],
+   [
+    121,
+    -8
+   ],
+   [
+    121,
+    -18
+   ],
+   [
+    128,
+    -18
+   ],
+   [
+    129,
+    -8
+   ],
+   [
+    129,
+    -18
+   ],
+   [
+    136,
+    -18
+   ],
+   [
+    137,
+    -8
+   ],
+   [
+    137,
+    -18
+   ],
+   [
+    144,
+    -18
+   ],
+   [
+    145,
+    -8
+   ],
+   [
+    145,
+    -18
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "LEAD CIRCO",
+  "dispositivo": "Mixer",
+  "parametro": "Send B",
+  "unidad": "dB",
+  "base": -16,
+  "puntos": [
+   [
+    81,
+    -16
+   ],
+   [
+    97,
+    -10
+   ],
+   [
+    105,
+    -10
+   ],
+   [
+    105,
+    -16
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "PAD OSCURO",
+  "dispositivo": "Mixer",
+  "parametro": "Send B",
+  "unidad": "dB",
+  "base": -14,
+  "puntos": [
+   [
+    33,
+    -14
+   ],
+   [
+    49,
+    -6
+   ],
+   [
+    49,
+    -14
+   ],
+   [
+    97,
+    -14
+   ],
+   [
+    113,
+    -6
+   ],
+   [
+    113,
+    -14
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "PAD OSCURO",
+  "dispositivo": "Auto Filter",
+  "parametro": "Frequency",
+  "unidad": "Hz",
+  "base": 5180,
+  "puntos": [
+   [
+    145,
+    5180
+   ],
+   [
+    161,
+    800
+   ]
+  ],
+  "linea_del_usuario": true
+ },
+ {
+  "pista": "VOX CORO",
+  "dispositivo": "Auto Filter",
+  "parametro": "Frequency",
+  "unidad": "Hz",
+  "base": 1940,
+  "puntos": [
+   [
+    81,
+    1000
+   ],
+   [
+    97,
+    1940
+   ],
+   [
+    105,
+    3500
+   ],
+   [
+    105,
+    1940
+   ],
+   [
+    129,
+    1940
+   ],
+   [
+    145,
+    3000
+   ]
+  ],
+  "linea_del_usuario": true
+ },
+ {
+  "pista": "CLAP",
+  "dispositivo": "Auto Filter",
+  "parametro": "Frequency",
+  "unidad": "Hz",
+  "base": 20000,
+  "puntos": [
+   [
+    17,
+    3000
+   ],
+   [
+    33,
+    20000
+   ],
+   [
+    145,
+    20000
+   ],
+   [
+    153,
+    3000
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "CLAP",
+  "dispositivo": "Mixer",
+  "parametro": "Send B",
+  "unidad": "dB",
+  "base": -24,
+  "puntos": [
+   [
+    41,
+    -24
+   ],
+   [
+    47,
+    -12
+   ],
+   [
+    49,
+    -12
+   ],
+   [
+    49,
+    -24
+   ],
+   [
+    64,
+    -24
+   ],
+   [
+    65,
+    -14
+   ],
+   [
+    65,
+    -24
+   ],
+   [
+    80,
+    -24
+   ],
+   [
+    81,
+    -14
+   ],
+   [
+    81,
+    -24
+   ],
+   [
+    128,
+    -24
+   ],
+   [
+    129,
+    -14
+   ],
+   [
+    129,
+    -24
+   ],
+   [
+    144,
+    -24
+   ],
+   [
+    145,
+    -14
+   ],
+   [
+    145,
+    -24
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "TOP LOOP",
+  "dispositivo": "Auto Filter",
+  "parametro": "Frequency",
+  "unidad": "Hz",
+  "base": 20000,
+  "puntos": [
+   [
+    25,
+    2000
+   ],
+   [
+    33,
+    20000
+   ],
+   [
+    63,
+    20000
+   ],
+   [
+    64.75,
+    3000
+   ],
+   [
+    65,
+    20000
+   ],
+   [
+    127,
+    20000
+   ],
+   [
+    128.75,
+    3000
+   ],
+   [
+    129,
+    20000
+   ],
+   [
+    145,
+    20000
+   ],
+   [
+    153,
+    2000
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "TOP LOOP",
+  "dispositivo": "EQ Eight",
+  "parametro": "1 Frequency",
+  "unidad": "Hz",
+  "base": 400,
+  "puntos": [
+   [
+    41,
+    400
+   ],
+   [
+    47,
+    1500
+   ],
+   [
+    49,
+    1500
+   ],
+   [
+    49,
+    400
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "HATS 909",
+  "dispositivo": "Auto Filter",
+  "parametro": "Frequency",
+  "unidad": "Hz",
+  "base": 20000,
+  "puntos": [
+   [
+    9,
+    3000
+   ],
+   [
+    25,
+    20000
+   ],
+   [
+    63,
+    20000
+   ],
+   [
+    64.75,
+    3000
+   ],
+   [
+    65,
+    20000
+   ],
+   [
+    127,
+    20000
+   ],
+   [
+    128.75,
+    3000
+   ],
+   [
+    129,
+    20000
+   ],
+   [
+    145,
+    20000
+   ],
+   [
+    161,
+    2000
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "PERC",
+  "dispositivo": "Auto Filter",
+  "parametro": "Frequency",
+  "unidad": "Hz",
+  "base": 20000,
+  "puntos": [
+   [
+    25,
+    2000
+   ],
+   [
+    33,
+    20000
+   ],
+   [
+    63,
+    20000
+   ],
+   [
+    64.75,
+    3000
+   ],
+   [
+    65,
+    20000
+   ],
+   [
+    127,
+    20000
+   ],
+   [
+    128.75,
+    3000
+   ],
+   [
+    129,
+    20000
+   ],
+   [
+    145,
+    20000
+   ],
+   [
+    153,
+    2000
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "PERC",
+  "dispositivo": "Mixer",
+  "parametro": "Send A",
+  "unidad": "dB",
+  "base": -24,
+  "puntos": [
+   [
+    56,
+    -24
+   ],
+   [
+    57,
+    -12
+   ],
+   [
+    57,
+    -24
+   ],
+   [
+    72,
+    -24
+   ],
+   [
+    73,
+    -12
+   ],
+   [
+    73,
+    -24
+   ],
+   [
+    120,
+    -24
+   ],
+   [
+    121,
+    -12
+   ],
+   [
+    121,
+    -24
+   ],
+   [
+    136,
+    -24
+   ],
+   [
+    137,
+    -12
+   ],
+   [
+    137,
+    -24
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "VOX RISA",
+  "dispositivo": "Mixer",
+  "parametro": "Send C",
+  "unidad": "dB",
+  "base": -12,
+  "puntos": [
+   [
+    48,
+    -12
+   ],
+   [
+    49,
+    -4
+   ],
+   [
+    49,
+    -12
+   ],
+   [
+    112,
+    -12
+   ],
+   [
+    113,
+    -4
+   ],
+   [
+    113,
+    -12
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "VOX RISA",
+  "dispositivo": "Auto Filter",
+  "parametro": "Frequency",
+  "unidad": "Hz",
+  "base": 20000,
+  "puntos": [
+   [
+    85,
+    20000
+   ],
+   [
+    85,
+    3000
+   ],
+   [
+    87,
+    20000
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "VOX ROBOT",
+  "dispositivo": "Mixer",
+  "parametro": "Send A",
+  "unidad": "dB",
+  "base": -14,
+  "puntos": [
+   [
+    56,
+    -14
+   ],
+   [
+    57,
+    -6
+   ],
+   [
+    57,
+    -14
+   ],
+   [
+    72,
+    -14
+   ],
+   [
+    73,
+    -6
+   ],
+   [
+    73,
+    -14
+   ],
+   [
+    120,
+    -14
+   ],
+   [
+    121,
+    -6
+   ],
+   [
+    121,
+    -14
+   ],
+   [
+    136,
+    -14
+   ],
+   [
+    137,
+    -6
+   ],
+   [
+    137,
+    -14
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "VOX ROBOT",
+  "dispositivo": "Auto Filter",
+  "parametro": "Frequency",
+  "unidad": "Hz",
+  "base": 20000,
+  "puntos": [
+   [
+    25,
+    2000
+   ],
+   [
+    33,
+    20000
+   ],
+   [
+    89,
+    20000
+   ],
+   [
+    89,
+    1500
+   ],
+   [
+    97,
+    20000
+   ]
+  ],
+  "linea_del_usuario": false
+ },
+ {
+  "pista": "FX RISERS",
+  "dispositivo": "Auto Filter",
+  "parametro": "Frequency",
+  "unidad": "Hz",
+  "base": 10000,
+  "puntos": [
+   [
+    44.5,
+    2000
+   ],
+   [
+    48.5,
+    10000
+   ],
+   [
+    108.5,
+    10000
+   ],
+   [
+    108.5,
+    2000
+   ],
+   [
+    112.5,
+    10000
+   ]
+  ],
+  "linea_del_usuario": false
+ }
+]
