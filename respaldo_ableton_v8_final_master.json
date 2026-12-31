@@ -153459,5 +153459,5 @@
    }
   ]
  },
- "nota_v8": "17 pistas. Master con Glue Compressor y Limiter calibrados; restaurar_sesion.py no puede cargarlos: ponerlos a mano y copiar los valores de \"master\". Curvas de automatizacion_v7 calculadas pero NO aplicadas en Live. Serum en LEAD CIRCO y PAD OSCURO: su sonido no esta en el JSON. Audio From del sidechain no es legible."
+ "nota_v8": "17 pistas. Master con Glue Compressor y Limiter calibrados; restaurar_sesion.py no puede cargarlos: ponerlos a mano y copiar los valores de \"master\". KICK 909, BASS ROLLING NATIVO y PAD OSCURO tienen en Live automatizacion de Frequency dibujada a mano por el usuario (sus puntos no son legibles por la API). Las demas curvas de automatizacion_v7 estan calculadas pero NO aplicadas. Serum en LEAD CIRCO y PAD OSCURO: su sonido no esta en el JSON. Audio From del sidechain no es legible."
 }
