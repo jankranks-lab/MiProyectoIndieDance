@@ -1,14 +1,14 @@
 {
  "formato": "respaldo_jankrank final",
- "fecha": "2026-12-31 21:32",
+ "fecha": "2026-12-31 21:48",
  "proyecto": {
   "archivo": "JANKRANK_FINAL_PRO.als",
-  "sha256": "a0a669897cd8613b8cff649da55084daec6b2852096b36ed8d7c73c336df81fe",
   "original_intacto": "JANKRANK_ORIGINAL_SEGURO.als",
-  "sha256_original": "5d551bf546a8df1e79d570a5d09e807457a21c74412f72e6fe6933c7a1aa6d3f"
+  "sha256_original": "5d551bf546a8df1e79d570a5d09e807457a21c74412f72e6fe6933c7a1aa6d3f",
+  "guardado": "Estos ajustes estan en la sesion abierta; faltaba guardar el .als con Ctrl+S al generar este archivo."
  },
  "automatizacion_aplicada": {
-  "estado": "ESCRITA en JANKRANK_FINAL_PRO.als y cargada en Live (automation_state activo); no escuchada ni verificada en reproduccion",
+  "estado": "ACTIVA: filtros de KICK, BASS ROLLING, ARP, LEAD, ROBOT, SNARE ROLL y EQ del KICK comprobados en reproduccion. Los envios de SNARE ROLL se leyeron fuera de su subida: no comprobados en vivo.",
   "adaptadas": {
    "ARP": "base 2.5 kHz en vez de 1.2; break desde 1.5 kHz",
    "LEAD CIRCO": "break desde 3 kHz en vez de 1.2",
@@ -884,32 +884,32 @@
     "Device On": "On"
    }
   },
-  "metodo": "Leido en pantalla del medidor de picos del Limiter (lineas de retencion), una lectura cada 0.5 s aprox.; error de unos +/-0.5 dB en la zona alta y mayor por debajo de -12 dB. No es LUFS ni true peak. Ratio, Range y techo: ver parametros.",
+  "metodo": "Lectura en pantalla del medidor de picos del Limiter.",
   "correccion": "Los picos publicados en v8, v9 y v10 (unos -6 dBFS en los drops) eran ERRONEOS por una calibracion incorrecta del medidor. Tambien era incorrecto que el Limiter no actuara. Usar solo los de esta version.",
-  "pico_dbfs_v11_antes_del_fader": {
+  "salida": "Con el fader a 0 dB la salida coincide con la del Limiter: techo -1.0 dBFS de pico de muestra (no true peak).",
+  "medicion": "Medido en JANKRANK_FINAL_PRO con las curvas activas y el fader a 0 dB, leyendo el medidor del Limiter (muestreado, +/-0.5 dB). Compas 145: de -0.8 (v11) a -2.0 dBFS. No es LUFS ni true peak.",
+  "pico_dbfs": {
    "compases 1-8": -4.4,
    "compases 9-16": -4.8,
-   "compases 17-24": -2.4,
+   "compases 17-24": -3.1,
    "compases 25-32": -2.5,
-   "compases 33-40": -2.0,
-   "compases 41-48": -2.3,
-   "compases 49-56": -1.5,
+   "compases 33-40": -2.2,
+   "compases 41-48": -2.2,
+   "compases 49-56": -2.2,
    "compases 57-64": -2.2,
    "compases 65-72": -2.4,
-   "compases 73-80": -2.1,
-   "compases 81-88": -2.8,
+   "compases 73-80": -2.3,
+   "compases 81-88": -2.5,
    "compases 89-96": -21.5,
-   "compases 97-104": -19.6,
-   "compases 105-112": -3.9,
-   "compases 113-120": -1.9,
-   "compases 121-128": -2.1,
+   "compases 97-104": -22.7,
+   "compases 105-112": -2.4,
+   "compases 113-120": -2.2,
+   "compases 121-128": -1.9,
    "compases 129-136": -2.3,
    "compases 137-144": -2.1,
-   "compases 145-152": -0.8,
+   "compases 145-152": -2.0,
    "compases 153-160": -2.4
-  },
-  "salida": "Con el fader a 0 dB la salida coincide con la del Limiter: techo -1.0 dBFS de pico de muestra (no true peak).",
-  "medicion": "PENDIENTE en esta version: los picos listados son de la v11, antes de inyectar las curvas. El motor de audio de Live estaba detenido al generar este archivo."
+  }
  },
  "rutas_de_envio": {
   "KICK 909": {
@@ -1021,7 +1021,7 @@
    }
   },
   "VOX RISA": {
-   "volumen": "-7.0 dB",
+   "volumen": "-12.5 dB",
    "envios": {
     "A-A-SLAP ECHO": "-inf dB",
     "B-B-DARK VERB": "-10.0 dB",
@@ -1042,26 +1042,26 @@
    "volumen": "-18.0 dB",
    "envios": {
     "A-A-SLAP ECHO": "-inf dB",
-    "B-B-DARK VERB": "-16.0 dB",
-    "C-C-PING DELAY": "-18.0 dB",
+    "B-B-DARK VERB": "-20.0 dB",
+    "C-C-PING DELAY": "-22.0 dB",
     "D-D-SHORT ROOM": "-inf dB"
    }
   },
   "FX RISERS": {
-   "volumen": "-13.0 dB",
+   "volumen": "-16.5 dB",
    "envios": {
     "A-A-SLAP ECHO": "-inf dB",
-    "B-B-DARK VERB": "-10.0 dB",
-    "C-C-PING DELAY": "-14.0 dB",
+    "B-B-DARK VERB": "-16.0 dB",
+    "C-C-PING DELAY": "-20.0 dB",
     "D-D-SHORT ROOM": "-inf dB"
    }
   },
   "FX IMPACTOS": {
-   "volumen": "-9.5 dB",
+   "volumen": "-14.5 dB",
    "envios": {
     "A-A-SLAP ECHO": "-inf dB",
-    "B-B-DARK VERB": "-8.0 dB",
-    "C-C-PING DELAY": "-14.0 dB",
+    "B-B-DARK VERB": "-14.998 dB",
+    "C-C-PING DELAY": "-20.0 dB",
     "D-D-SHORT ROOM": "-inf dB"
    }
   }
@@ -1193,7 +1193,7 @@
   "root_note": 11,
   "scale_mode": true,
   "is_playing": false,
-  "current_song_time": 641.7618139672827,
+  "current_song_time": 641.5897928949357,
   "loop": false,
   "loop_start": 60.0,
   "loop_length": 4.0
@@ -1210,12 +1210,12 @@
     "name": "Master",
     "volume": 0.8500000238418579,
     "panning": 0.0,
-    "output_meter_left": 0.0,
+    "output_meter_left": 0.002980081597343087,
     "output_meter_right": 0.0,
-    "output_meter_level": 0.0
+    "output_meter_level": 0.056238677352666855
    },
    "is_playing": false,
-   "current_song_time": 641.7618139672827,
+   "current_song_time": 641.5897928949357,
    "song_length": 673.7618140589569,
    "loop": false,
    "loop_start": 60.0,
@@ -139751,7 +139751,7 @@
     "mute": false,
     "solo": false,
     "arm": false,
-    "volume": 0.6749299764633179,
+    "volume": 0.5374439358711243,
     "panning": 0.0,
     "sends": [
      {
@@ -140301,7 +140301,7 @@
        {
         "index": 44,
         "name": "5 Filter On A",
-        "value": 0.0,
+        "value": 1.0,
         "min": 0.0,
         "max": 1.0,
         "is_enabled": true,
@@ -140321,7 +140321,7 @@
        {
         "index": 46,
         "name": "5 Frequency A",
-        "value": 0.2991841733455658,
+        "value": 0.8125852346420288,
         "min": 0.0,
         "max": 1.0,
         "is_enabled": true,
@@ -140331,7 +140331,7 @@
        {
         "index": 47,
         "name": "5 Gain A",
-        "value": 0.0,
+        "value": -2.5,
         "min": -15.0,
         "max": 15.0,
         "is_enabled": true,
@@ -140341,7 +140341,7 @@
        {
         "index": 48,
         "name": "5 Q A",
-        "value": 0.37666621804237366,
+        "value": 0.4300000071525574,
         "min": 0.0,
         "max": 1.0,
         "is_enabled": true,
@@ -145135,12 +145135,12 @@
      },
      {
       "index": 1,
-      "value": 0.6000000238418579,
+      "value": 0.5,
       "name": "B-B-DARK VERB"
      },
      {
       "index": 2,
-      "value": 0.550000011920929,
+      "value": 0.44999998807907104,
       "name": "C-C-PING DELAY"
      },
      {
@@ -147659,7 +147659,7 @@
        {
         "index": 44,
         "name": "5 Filter On A",
-        "value": 0.0,
+        "value": 1.0,
         "min": 0.0,
         "max": 1.0,
         "is_enabled": true,
@@ -147679,7 +147679,7 @@
        {
         "index": 46,
         "name": "5 Frequency A",
-        "value": 0.2991841733455658,
+        "value": 0.817488968372345,
         "min": 0.0,
         "max": 1.0,
         "is_enabled": true,
@@ -147689,7 +147689,7 @@
        {
         "index": 47,
         "name": "5 Gain A",
-        "value": 0.0,
+        "value": -3.0,
         "min": -15.0,
         "max": 15.0,
         "is_enabled": true,
@@ -147699,7 +147699,7 @@
        {
         "index": 48,
         "name": "5 Q A",
-        "value": 0.37666621804237366,
+        "value": 0.4300000071525574,
         "min": 0.0,
         "max": 1.0,
         "is_enabled": true,
@@ -148726,7 +148726,7 @@
     "mute": false,
     "solo": false,
     "arm": false,
-    "volume": 0.5249298810958862,
+    "volume": 0.4374438524246216,
     "panning": 0.0,
     "sends": [
      {
@@ -148736,12 +148736,12 @@
      },
      {
       "index": 1,
-      "value": 0.75,
+      "value": 0.6000000238418579,
       "name": "B-B-DARK VERB"
      },
      {
       "index": 2,
-      "value": 0.6499999761581421,
+      "value": 0.5,
       "name": "C-C-PING DELAY"
      },
      {
@@ -149309,7 +149309,7 @@
        {
         "index": 44,
         "name": "5 Filter On A",
-        "value": 0.0,
+        "value": 1.0,
         "min": 0.0,
         "max": 1.0,
         "is_enabled": true,
@@ -149329,7 +149329,7 @@
        {
         "index": 46,
         "name": "5 Frequency A",
-        "value": 0.2991841733455658,
+        "value": 0.817488968372345,
         "min": 0.0,
         "max": 1.0,
         "is_enabled": true,
@@ -149339,7 +149339,7 @@
        {
         "index": 47,
         "name": "5 Gain A",
-        "value": 0.0,
+        "value": -3.0,
         "min": -15.0,
         "max": 15.0,
         "is_enabled": true,
@@ -149349,7 +149349,7 @@
        {
         "index": 48,
         "name": "5 Q A",
-        "value": 0.37666621804237366,
+        "value": 0.4300000071525574,
         "min": 0.0,
         "max": 1.0,
         "is_enabled": true,
@@ -152128,7 +152128,7 @@
     "mute": false,
     "solo": false,
     "arm": false,
-    "volume": 0.6124446392059326,
+    "volume": 0.4874438941478729,
     "panning": 0.0,
     "sends": [
      {
@@ -152138,12 +152138,12 @@
      },
      {
       "index": 1,
-      "value": 0.800000011920929,
+      "value": 0.625,
       "name": "B-B-DARK VERB"
      },
      {
       "index": 2,
-      "value": 0.6499999761581421,
+      "value": 0.5,
       "name": "C-C-PING DELAY"
      },
      {
@@ -152321,7 +152321,7 @@
        {
         "index": 5,
         "name": "1 Filter Type A",
-        "value": 1.0,
+        "value": 0.0,
         "min": 0.0,
         "max": 7.0,
         "is_enabled": true,
@@ -152331,7 +152331,7 @@
        {
         "index": 6,
         "name": "1 Frequency A",
-        "value": 0.16277655959129333,
+        "value": 0.3825828433036804,
         "min": 0.0,
         "max": 1.0,
         "is_enabled": true,
@@ -152711,7 +152711,7 @@
        {
         "index": 44,
         "name": "5 Filter On A",
-        "value": 0.0,
+        "value": 1.0,
         "min": 0.0,
         "max": 1.0,
         "is_enabled": true,
@@ -152731,7 +152731,7 @@
        {
         "index": 46,
         "name": "5 Frequency A",
-        "value": 0.2991841733455658,
+        "value": 0.817488968372345,
         "min": 0.0,
         "max": 1.0,
         "is_enabled": true,
@@ -152741,7 +152741,7 @@
        {
         "index": 47,
         "name": "5 Gain A",
-        "value": 0.0,
+        "value": -3.5,
         "min": -15.0,
         "max": 15.0,
         "is_enabled": true,
@@ -152751,7 +152751,7 @@
        {
         "index": 48,
         "name": "5 Q A",
-        "value": 0.37666621804237366,
+        "value": 0.4300000071525574,
         "min": 0.0,
         "max": 1.0,
         "is_enabled": true,
@@ -156582,9 +156582,9 @@
       ]
      }
     ],
-    "output_meter_left": 0.0,
+    "output_meter_left": 0.0030344913247972727,
     "output_meter_right": 0.0,
-    "output_meter_level": 0.0
+    "output_meter_level": 0.05629539489746094
    },
    {
     "index": 1,
@@ -159623,9 +159623,9 @@
      ]
     }
    ],
-   "output_meter_left": 0.0,
+   "output_meter_left": 0.002980081597343087,
    "output_meter_right": 0.0,
-   "output_meter_level": 0.0
+   "output_meter_level": 0.056238677352666855
   },
   "cue_points": [
    {
@@ -159698,5 +159698,11 @@
    "VOX CORO",
    "VOX ROBOT"
   ]
+ },
+ "cambios_transiciones": {
+  "FX IMPACTOS": "vol -9.5 -> -14.5; B -8 -> -15; C -14 -> -20; HP 35 Hz 12 dB/oct -> 190 Hz 48 dB/oct (causa principal del exceso de graves); 5.4 kHz -3.5 dB",
+  "FX RISERS": "vol -13 -> -16.5; B -10 -> -16; C -14 -> -20; 5.4 kHz -3 dB; HP 200 Hz ya activo",
+  "FX NOISE SYNTH": "B -16 -> -20; C -18 -> -22; 5.4 kHz -3 dB; HP 300 Hz ya activo",
+  "VOX RISA": "vol -7 -> -12.5; 5.2 kHz -2.5 dB; HP 250 Hz ya activo"
  }
 }
